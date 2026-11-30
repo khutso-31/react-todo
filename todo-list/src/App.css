@@ -1,0 +1,196 @@
+*{
+  margin: 0;
+  padding:0;
+}
+
+body, html, #root{
+
+  height: 100%;
+  margin: 0;
+}
+
+main{
+  padding: 100px 150px;
+  min-height:100vh;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  margin-left: 25%;
+  position: relative;
+}
+.header{
+  display: flex;
+  width: 390px;
+  gap:20px;
+}
+.search{
+  display: flex;
+  align-items: left;
+}
+input[type="search"]{
+  width: 400px;
+  border-color: blueviolet;
+  border-radius: 4px;
+  padding: 10px;
+  
+}
+.filter-section{
+  display: flex;
+  flex:1;
+  gap:10px;
+  
+
+}
+#filter{
+  background-color: blueviolet;
+  border:none;
+  background: 4px;
+  
+}
+option{
+  background-color: white;
+  color: hsl(243, 100%, 69%);;
+}
+.theme{ 
+  background-color: hsl(243, 100%, 69%);
+  border: none;
+  border-radius: 4px;
+align-items: center ;
+padding: 5px;
+}
+
+
+.list{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.list-items{
+  display: flex;
+  justify-content: space-between;
+  gap:20px;
+  padding-bottom: 20px;
+ 
+}
+
+.icons {
+  display: flex;
+  padding-left: 30%;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.check{
+  appearance: none;
+  width: 24px;
+  height:  24px;
+  border:2px solid hsl(243, 100%, 69%);
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  vertical-align: middle;
+
+}
+.check:checked{
+  background-color: hsl(243, 100%, 69%);
+  border-color: hsl(243, 100%, 69%);
+}
+
+.Inline{ 
+  width: 60%;
+  height:2px;
+  margin-left: 20% ;
+  margin-right: 28%;
+
+}
+.addNote{
+  border: 2px solid hsl(243, 100%, 69%);
+  border-radius:50% ;
+  align-items: flex-end;
+  position: absolute;
+  bottom:30px;
+  right: 430px;
+  background-color: hsl(243, 100%, 69%);
+  cursor:pointer;
+}
+.Add{
+  color:#fff;
+}
+
+main.dark {
+  background: #252525;
+  color: white;
+  min-height: 100vh;
+}
+
+main.dark h1,
+main.dark h2 {
+  color: white;
+}
+
+main.dark .Inline {
+  border-color: #555;
+}
+
+main.dark .search input,
+main.dark .filter-section select {
+  background: #333;
+  color: white;
+  border-color: #555;
+}
+
+main.dark .theme {
+  color: white;
+}
+
+main.dark .icon-btn {
+  color: white;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+.task-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.task-link:hover {
+  text-decoration: underline;
+}
+
+.task-details {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.task-details h1,
+.task-details p {
+  margin: 16px 0;
+}
+
+.task-details a {
+  color: hsl(243, 100%, 69%);
+}
